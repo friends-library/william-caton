@@ -74,7 +74,7 @@ whereupon I came to be pretty well discharged.
 
 [.emphasized]
 +++[+++The following letter is from the Swarthmore Collection:
-Thomas Willan, it appears, was a Friend of Kendal.]
+Thomas Willan, it appears, was a Friend of Kendal.+++]+++
 
 [.embedded-content-document.letter]
 --
@@ -132,7 +132,7 @@ He with several others who were present with me,
 were pretty moderate and civil towards me.
 Friends here with others were very desirous that it should be printed,
 but it could not be done here; and therefore,
-it is sent to Newcastle in order to be printed; and when it is,
+it is sent to Newcastle in order to be printed; and if it is,
 it is likely that you with Friends may see it.
 I purpose shortly, God willing, to pass westward, and after I have visited Friends there,
 I know not to the contrary but I may return for England.
@@ -159,7 +159,7 @@ shall therefore be sparing; and remain your dear friend and brother in the pure 
 William Caton
 
 [.signed-section-context-close]
-Leith, near Edinburgh, 14th of Ninth month, 1659.]
+Leith, near Edinburgh, 14th of Ninth month, 1659.
 
 --
 

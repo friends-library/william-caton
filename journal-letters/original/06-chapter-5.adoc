@@ -1,5 +1,6 @@
 == Chapter V.
 
+[.chapter-synopsis]
 * 1655+++.+++ He visits Calais in France
 * Returns to Dover
 * Travels to Yarmouth, and afterwards into the North
