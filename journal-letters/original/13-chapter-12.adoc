@@ -75,7 +75,7 @@ whereupon I came to be pretty well discharged.
 
 [.offset]
 +++[+++The following letter is from the Swarthmore Collection:
-Thomas Willan, it appears, was a Friend of Kendal.]
+Thomas Willan, it appears, was a Friend of Kendal.+++]+++
 
 [.embedded-content-document.letter]
 --
@@ -154,13 +154,13 @@ he was stopped by two troopers, who asked him if he had any letters;
 on his informing them he had one, they took him before the governor.
 It seems that great eagerness for information on the state of Scotland then prevailed,
 that nation being reported by the writer to be at this period "`in a mighty uproar.`"]
-shall therefore be sparing; and remain my dear friend and brother in the pure truth,
+shall therefore be sparing; and remain thy dear friend and brother in the pure truth,
 
 [.signed-section-signature]
 William Caton
 
 [.signed-section-context-close]
-Leith, near Edinburgh, 14th of Ninth month, 1659.]
+Leith, near Edinburgh, 14th of Ninth month, 1659.
 
 --
 
